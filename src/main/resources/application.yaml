@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: BankingApplication
+
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/bankingapp
+    username: root
+    password: Abhijeet06
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+      naming:
+        physical-strategy: org.hibernate.boot.model.naming.PhysicalNamingStrategyStandardImpl
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQLDialect
+        format_sql: true
+        globally_quoted_identifiers: true
